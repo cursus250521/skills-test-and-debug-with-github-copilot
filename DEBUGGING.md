@@ -2,12 +2,12 @@
 
 ## What the code does
 
-<!-- Replace this comment with your explanation of the split_bill data flow. -->
+The code splits a bill for the number of people
 
 ## Baseline evidence
 
-<!-- Replace this comment with the command you ran and what its result established. -->
+python -m pytest -q has passed as a result
 
 ## Hypothesis
 
-<!-- Replace this comment with a specific, falsifiable explanation for the reported cent mismatch. -->
+rounding issues can create a cent wrong, a 0,5ct does not exist
